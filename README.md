@@ -1,2 +1,10 @@
-# Task-4-Dashboard
-Interactive Superstore Sales Dashboard using HTML, JavaScript, and Chart.js for business insights and sales analysis.
+Task-4-Dashboard
+│
+├── superstore_dashboard.html
+├── train.csv
+├── PPT Summary.pptx
+├── Screenshots
+│   ├── dashboard1.png
+│   ├── dashboard2.png
+│   └── dashboard3.png
+└── README.md
